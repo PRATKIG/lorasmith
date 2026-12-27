@@ -150,3 +150,9 @@ Otherwise the model also learns to write questions like your users, which is not
 - [Truthgauge](https://github.com/PRATKIG/truthgauge) tests language models for made-up answers
 
 Found a bug or missing something? [Open an issue](https://github.com/PRATKIG/lorasmith/issues).
+
+## About the author
+
+Hi, I'm Prateek. I founded [SettleBuddy](https://settlebuddy.io), one AI app for your whole move to a new country. It covers visas, housing, learning the language and settling in.
+
+Made by **Prateek Singh** ([Instagram](https://www.instagram.com/yours_trulyprateek/)), founder of **SettleBuddy** ([settlebuddy.io](https://settlebuddy.io))
