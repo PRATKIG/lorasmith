@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lorasmith"
+version = "0.1.0"
+description = "LoRA and QLoRA fine-tuning written from scratch in PyTorch: adapters, 4-bit NF4 weights with double quantization, answer-only loss, merge, and files that Hugging Face PEFT can load."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["lora", "qlora", "fine-tuning", "peft", "llm", "pytorch", "quantization", "nf4", "machine-learning", "python"]
+dependencies = ["torch>=2.2", "safetensors", "numpy"]
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/lorasmith"
+
+[project.scripts]
+lorasmith = "lorasmith.cli:main"
+
+[tool.ruff]
+line-length = 125
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
